@@ -399,7 +399,7 @@
     <!-- #endregion main -->
     <!-- #region footer -->
     <footer class="footer" id="footer">
-      <div class="container">
+      <div class="container wrapper-footer">
         <div class="logo-text-social-footer">
           <div>
             <a class="logo" href="./index.html"
@@ -414,35 +414,111 @@
             <p class="social-text">Social media</p>
             <ul class="circle-link-list">
               <li>
-                <a class="circle-link" href="#"
+                <a class="circle-link circle-link-footer" href="#"
                   ><svg width="16" height="16">
                     <use href="./images/icons.svg#instagram"></use></svg
                 ></a>
               </li>
               <li>
-                <a class="circle-link" href="#"
+                <a class="circle-link circle-link-footer" href="#"
                   ><svg width="16" height="16">
                     <use href="./images/icons.svg#twitter"></use>
                   </svg>
                 </a>
               </li>
               <li>
-                <a class="circle-link" href="#"
+                <a class="circle-link circle-link-footer" href="#"
                   ><svg width="16" height="16">
                     <use href="./images/icons.svg#facebook"></use></svg
                 ></a>
               </li>
               <li>
-                <a class="circle-link" href="#"
+                <a class="circle-link circle-link-footer" href="#"
                   ><svg width="16" height="16">
                     <use href="./images/icons.svg#linkedin"></use></svg
                 ></a>
               </li>
             </ul>
+            
           </div>
         </div>
+      <div>
+        <form>
+          <div class="form-wrapper-footer">
+             <div class="footer-form-left">
+          <label class="subscribe" for="email">Subscribe</label>
+          <input type="email" id="email" name="email" placeholder="E-mail"/>
+        </div>
+        <div class="footer-form-right">
+          <button class="footer-btn" type="submit">Subscribe
+            <svg class="icon-send" width="24" height="20">
+              <use href="./images/icons.svg#icon-send"></use>
+            </svg>
+          </button>
+        </div>
+          </div>
+        </form>
+      </div>
       </div>
     </footer>
     <!-- #endregion footer -->
+    <!-- #region backdrop-modal-->
+     <div class="backdrop is-open">
+      <div class="modal">
+        <button class="modal-close-btn" type="button">
+          <svg class=".icon-close" width="8" height="8">
+            <use href="./images/icons.svg#close-icon"></use>
+          </svg>
+        </button>
+        <p class="modal-text">Leave your contacts and we will call you back</p>
+        <form>
+          <div class="form-wrapper-cont">
+            <label class="modal-form-label" for="user-name">Name</label>
+            <div class="modal-cont-input">
+              <input class="modal-input" type="text" id="user-name" required/>
+              <svg class="modal-icon" width="18" height="18">
+                <use href="./images/icons.svg#user"></use>
+              </svg>
+            </div>
+          </div>
+          <div class="form-wrapper-cont">
+            <label class="modal-form-label" for="user-tell">Phone number</label>
+            <div class="modal-cont-input">
+              <input class="modal-input" type="tel" id="user-tell" required/>
+              <svg class="modal-icon" width="18" height="18">
+                <use href="./images/icons.svg#phone"></use>
+              </svg>
+            </div>
+          </div>
+          <div class="form-wrapper-cont">
+            <label class="modal-form-label" for="user-email">Email</label>
+            <div class="modal-cont-input">
+              <input class="modal-input" type="email" id="user-email" required/>
+              <svg class="modal-icon" width="18" height="18">
+                <use href="./images/icons.svg#email"></use>
+              </svg>
+            </div>
+          </div>
+          <div class="form-wrapper-cont-coment">
+            <label class="modal-form-label-coment" for="user-coment">Comment</label>
+            <textarea class="modal-textarea" id="user-coment" placeholder="Text input"></textarea>
+          </div>
+          <div class="modal-cont-checkbox">
+            <input class="checkbox visually-hidden" type="checkbox" id="user-checkbox"/>
+            <label class="custom-label-user-checkbox" for="user-checkbox">
+              <span class="custom-checkbox"><svg class="" width="10" height="8">
+                <use href="./images/icons.svg#check-mark"></use>
+              </svg></span>
+              I accept the terms and conditions of the <a class="privacy-policy" href="#">Privacy Policy</a>
+            </label>
+          </div>
+          <div class="modal-btn-submit">
+            <button class="modal-submit" type="submit">Send</button>
+          </div>
+        </form>
+      </div>
+     </div>
+    <!-- #endregion backdrop-modal-->
   </body>
 </html>
+
